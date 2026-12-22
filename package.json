@@ -27,11 +27,11 @@
 	"devDependencies": {
 		"@actions/core": "^3.0.1",
 		"@types/node": "^26.6.12",
-		"oxfmt": "^0.82.0",
-		"oxlint": "^1.97.0",
-		"oxlint-tsgolint": "^7.0.2009",
-		"rolldown": "^1.5.0",
-		"typescript": "^7.0.2"
+		"oxfmt": "^0.83.0",
+		"oxlint": "^1.98.0",
+		"oxlint-tsgolint": "^7.1.2000",
+		"rolldown": "^1.5.1",
+		"typescript": "^7.1.2"
 	},
 	"engines": {
 		"node": ">=24.0.0"
